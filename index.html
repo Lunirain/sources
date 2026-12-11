@@ -1,10 +1,28 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>影片資料來源</title>
-<style>body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;max-width:720px;margin:0 auto;padding:48px 20px;line-height:1.8;background:#f7f5f0;color:#1f2328}
-a.card{display:block;background:#fff;border:1px solid #e3dfd6;border-radius:12px;padding:16px 18px;margin:12px 0;text-decoration:none;color:inherit}
-a.card:hover{border-color:#8a1c1c}.meta{color:#5f6670;font-size:.9rem}
-@media (prefers-color-scheme:dark){body{background:#16181c;color:#e8e6e1}a.card{background:#1f2227;border-color:#33373e}.meta{color:#a3a9b1}}</style></head>
-<body><h1>影片資料來源</h1><p class="meta">每支影片用到的公開資料，整理成一頁。</p>
-<a class="card" href="007.html"><b>台灣為什麼沒有 007？</b><div class="meta">2026-12-12｜情報人員、國安路線</div></a>
-</body></html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>影片資料來源</title><style>:root{--bg:#f7f5f0;--card:#fff;--ink:#1f2328;--sub:#5f6670;--line:#e3dfd6;--accent:#8a1c1c;--link:#1a5fb4;--t-fact:#2e7d32;--t-news:#1565c0;--t-claim:#c62828;--t-analysis:#6a1b9a}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--card:#1f2227;--ink:#e8e6e1;--sub:#a3a9b1;--line:#33373e;--accent:#e57373;--link:#8ab4f8}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.75}a{color:var(--link)}
+header.hero{padding:56px 20px 40px;text-align:center;border-bottom:1px solid var(--line)}.kicker{letter-spacing:.2em;font-size:.8rem;color:var(--sub)}
+h1{font-size:clamp(1.9rem,6vw,3rem);margin:8px 0 12px;letter-spacing:.04em}.lead{max-width:640px;margin:0 auto;color:var(--sub)}
+.insight{max-width:680px;margin:28px auto 0;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:10px;padding:18px 22px;text-align:left}
+.insight b{color:var(--accent);letter-spacing:.1em;font-size:.85rem;display:block;margin-bottom:6px}.insight ol{margin:0;padding-left:1.3em}
+nav.toc{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:10px 16px;display:flex;gap:8px;overflow-x:auto;max-width:1000px;scrollbar-width:none}
+nav.toc a{display:block;white-space:nowrap;text-decoration:none;color:var(--ink);padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.9rem;background:var(--card)}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:8px 20px 40px}section{padding-top:40px;scroll-margin-top:60px}.part{color:var(--accent);font-size:.8rem;letter-spacing:.2em}
+h2{font-size:1.45rem;margin:4px 0 6px}.say{color:var(--sub);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}.card h3{font-size:1rem;margin:0;line-height:1.5}.meta{font-size:.85rem;color:var(--sub)}
+.links{margin-top:auto;display:flex;gap:14px;align-items:center}.links a{font-size:.9rem;text-decoration:none;font-weight:600}
+a.go::after{content:"";position:absolute;inset:0;border-radius:12px}a.bk{position:relative;z-index:1;font-weight:400;color:var(--sub)}
+.tag{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:999px;color:#fff;margin-right:6px}
+.fact{background:var(--t-fact)}.news{background:var(--t-news)}.claim{background:var(--t-claim)}.analysis{background:var(--t-analysis)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 16px;justify-content:center;margin-top:22px;font-size:.85rem;color:var(--sub)}
+footer{text-align:center;color:var(--sub);font-size:.85rem;padding:32px 20px 48px;border-top:1px solid var(--line)}.top{display:inline-block;margin-top:10px}
+a.card.plain{text-decoration:none;color:inherit}
+@media (max-width:600px){header.hero{padding:40px 16px 28px}main{padding:0 14px 32px}section{padding-top:32px}}</style></head><body>
+<header class="hero"><div class="kicker">SOURCES</div><h1>影片資料來源</h1><p class="lead">每支影片用到的公開資料，整理成一頁。</p></header><main><div class="grid" style="margin-top:32px">
+<a class="card plain" href="007.html"><h3>台灣為什麼沒有 007？</h3><div class="meta">2026-12-12｜情報人員、國安路線</div></a>
+</div></main></body></html>
